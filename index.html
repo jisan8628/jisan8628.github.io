@@ -1,10 +1,201 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Jisan Site</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JISAN AL MAHMUD</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  background:#f4f7fb;
+  font-family:"Inter",sans-serif;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+  padding:20px;
+}
+
+.profile-grid{
+  max-width:1100px;
+  width:100%;
+  display:grid;
+  grid-template-columns:300px 1fr;
+  gap:24px;
+}
+
+.sidebar{
+  background:#fff;
+  border-radius:30px;
+  padding:30px;
+  text-align:center;
+  box-shadow:0 15px 30px rgba(0,0,0,0.08);
+}
+
+.avatar-frame{
+  width:140px;
+  height:140px;
+  border-radius:50%;
+  overflow:hidden;
+  margin:auto;
+  border:4px solid white;
+  box-shadow:0 10px 20px rgba(0,0,0,0.15);
+}
+
+.avatar-frame img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.signature{
+  font-family:"Alex Brush";
+  font-size:42px;
+  margin-top:10px;
+}
+
+.role-badge{
+  background:linear-gradient(45deg,#1e2b4f,#3c6df0);
+  color:#fff;
+  padding:6px 16px;
+  border-radius:30px;
+  margin:10px 0;
+  display:inline-block;
+}
+
+.sidebar-desc{
+  font-size:14px;
+  margin:15px 0;
+}
+
+.btn{
+  display:block;
+  margin:10px 0;
+  padding:12px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:600;
+}
+
+.btn-primary{
+  background:#1e2b4f;
+  color:white;
+}
+
+.btn-outline{
+  border:1px solid #ccc;
+  color:#1e2b4f;
+}
+
+.main-panel{
+  background:#fff;
+  border-radius:30px;
+  padding:30px;
+  box-shadow:0 15px 30px rgba(0,0,0,0.05);
+}
+
+h2{font-size:30px;margin-bottom:10px}
+.lead{color:#1e3c72;margin-bottom:20px}
+
+.service-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:15px;
+}
+
+.service-item{
+  padding:15px;
+  border-radius:15px;
+  background:#f7faff;
+  transition:0.3s;
+}
+
+.service-item:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 20px rgba(0,0,0,0.08);
+}
+
+.contact{
+  margin-top:20px;
+  background:#eef4ff;
+  padding:20px;
+  border-radius:20px;
+}
+
+@media(max-width:700px){
+  .profile-grid{grid-template-columns:1fr}
+}
+</style>
 </head>
+
 <body>
-    <h1>Hello Jisan 🔥</h1>
-    <p>My first GitHub website</p>
+
+<div class="profile-grid">
+
+<div class="sidebar">
+  <div class="avatar-frame">
+    <img src="jisan.jpeg">
+  </div>
+
+  <h1 class="signature">Jisan</h1>
+  <div class="role-badge">Student & Freelancer</div>
+
+  <p class="sidebar-desc">
+    I build websites and grow digital businesses. Passionate about freelancing and future success.
+  </p>
+
+  <a class="btn btn-outline" href="mailto:jisan0538@gmail.com">Email Me</a>
+  <a class="btn btn-primary" href="#contact">Contact</a>
+</div>
+
+<div class="main-panel">
+
+  <h2>Hi, I'm JISAN AL MAHMUD</h2>
+  <div class="lead">Student · Web Developer · Freelancer</div>
+
+  <p>
+    I am a student and passionate freelancer. I love creating modern websites and working on online business ideas.
+  </p>
+
+  <h3>What I Do</h3>
+
+  <div class="service-grid">
+
+    <div class="service-item">
+      <h4>Web Development</h4>
+      <p>Create modern and responsive websites</p>
+    </div>
+
+    <div class="service-item">
+      <h4>Freelancing</h4>
+      <p>Work with clients and earn online</p>
+    </div>
+
+    <div class="service-item">
+      <h4>Business Idea</h4>
+      <p>Grow online shop and digital income</p>
+    </div>
+
+    <div class="service-item">
+      <h4>Support</h4>
+      <p>Help people with tech and websites</p>
+    </div>
+
+  </div>
+
+  <div class="contact" id="contact">
+    <p><b>Name:</b> JISAN AL MAHMUD</p>
+    <p><b>Email:</b> jisan0538@gmail.com</p>
+    <p><b>Phone:</b> 01309488169</p>
+  </div>
+
+</div>
+
+</div>
+
 </body>
 </html>
